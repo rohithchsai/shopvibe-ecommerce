@@ -1,2 +1,0 @@
-# shopvibe-ecommerce
-shopvibe-ecommerce
